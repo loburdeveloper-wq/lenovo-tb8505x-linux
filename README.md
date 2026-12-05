@@ -6,6 +6,12 @@ Documenting an Ubuntu/Ubuntu Touch-style ARM64 rootfs and Halium-based boot work
 
 > ⚠️ This repository does **not** contain a verified bootable firmware release. A completed eMMC write is **not** evidence that Linux boots or that display, touch, LTE, Wi-Fi and other hardware work.
 
+## Important origin and compatibility warning
+
+**The supplied source port is adapted from an upstream project for TB-8505F, not a proven TB-8505X port.** Its README and upstream forum state the upstream device is TB-8505F. The local `deviceinfo` targets TB-8505X (`akita_row_call`), but this alone does not prove kernel, DTBO, display or modem compatibility. Also, upstream's `fastboot flash system ubuntu.img` flow is **not** the same as the experimental `userdata`-hosted legacy layout here.
+
+Reviewed port files are now stored in [`port/`](port/); see [source audit and import decisions](docs/PORT_SOURCE_AUDIT_2026-12-05.md). **Do not use this repository as a confirmed installation guide.**
+
 ## Verified status — 2026-12-05
 
 - Device detected in MediaTek BROM; MTKClient successfully read the GPT and original `boot` and `dtbo` partitions.
