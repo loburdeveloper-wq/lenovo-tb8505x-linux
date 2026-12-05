@@ -1,0 +1,27 @@
+{
+  "model": "Lenovo Tab M8 TB-8505X",
+  "project": "akita_row_call",
+  "purpose": "OFFLINE source preparation ONLY",
+  "source": "[local Windows source audit folder]",
+  "destination": "[local Windows port working folder]",
+  "changes": [
+    {
+      "file": "deviceinfo",
+      "replacements": 4,
+      "sha256_after": "b26c8797bad0b4d2f21e300ed44e72e7a921e4a9ff9b907fe81e24c7faf9e580"
+    },
+    {
+      "file": "overlay\\system\\etc\\deviceinfo\\devices\\halium.yaml",
+      "replacements": 1,
+      "sha256_after": "370b82eaedba59cf5842bc2da413cd51f89c16aa59318b4aee38fb64c96008ec"
+    }
+  ],
+  "other_references_needing_manual_review": [
+    "README.md"
+  ],
+  "build_tested": false,
+  "hardware_tested": false,
+  "flash_attempted": false,
+  "generated_utc": "2026-12-04T21:53:26.044398+00:00",
+  "note": "Historical snapshot as of 2026-12-04. On 2026-12-05 MTKClient successfully wrote userdata; no successful Linux boot is demonstrated."
+}
