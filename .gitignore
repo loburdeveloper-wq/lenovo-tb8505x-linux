@@ -1,0 +1,37 @@
+# Firmware, raw partitions, archives and backups must stay local
+*.img
+*.img.*
+*.bin
+*.raw
+*.qcow2
+*.vhd
+*.vhdx
+*.iso
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.zst
+*.gz
+*.xz
+*.lz4
+*.sparse
+*.bak
+*.dump
+*.log
+*.key
+*.pem
+*.p12
+*.pfx
+.env
+.env.*
+backup/
+userdata_stage/
+userdata_linux.img
+ubuntu_verify.img
+MTKClient_Standalone/
+**/__pycache__/
+*.pyc
+# Do not accidentally publish personal device dumps or credentials
+private/
+secrets/
